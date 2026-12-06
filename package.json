@@ -1,6 +1,6 @@
 {
   "name": "@acedatacloud/mastra-gpt-image",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "GPT Image image generation and image editing ToolProvider for Mastra agents and Studio, by Ace Data Cloud.",
   "type": "module",
   "license": "MIT",
